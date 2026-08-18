@@ -37,6 +37,9 @@ namespace ProgramacionV.Api.Migrations
                     b.Property<int>("ProgramaAcademicoId")
                         .HasColumnType("INTEGER");
 
+                    b.Property<string>("Telefono")
+                        .HasColumnType("TEXT");
+
                     b.HasKey("Id");
 
                     b.HasIndex("ProgramaAcademicoId");
