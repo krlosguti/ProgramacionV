@@ -12,6 +12,8 @@ public class Estudiante
 
     public string? Telefono { get; set; }
 
+    public string? Celular { get; set; }
+
     public int ProgramaAcademicoId { get; set; }
 
     public ProgramaAcademico? ProgramaAcademico { get; set; }
